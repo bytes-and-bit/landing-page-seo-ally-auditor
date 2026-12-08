@@ -1,3 +1,10 @@
+```markdown
+# Landing Page SEO & Accessibility Auditor
+
+**Live Demo:** https://spectacular-belekoy-57124b.netlify.app   
+**Tech Stack:** HTML5, CSS3, Vanilla JavaScript (ES6+), Browser `DOMParser` API
+
+
 A client-side static HTML auditing tool that parses raw landing page markup in memory and evaluates technical SEO metadata, semantic heading structure, accessibility labels, and conversion-focused link clarity.
 
 ## Audit Rules & Checks
