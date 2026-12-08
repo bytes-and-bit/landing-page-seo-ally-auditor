@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page SEO &amp; Accessibility Auditor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="auditor">
+    <header class="header">
+      <div>
+        <p class="eyebrow">Web &amp; Digital Marketing Portfolio</p>
+        <h1>Landing Page SEO &amp; Accessibility Auditor</h1>
+      </div>
+      <p class="lead">
+        Parse any landing page HTML snippet in the browser with <code>DOMParser</code> to catch SEO gaps, accessibility barriers, and conversion friction before publishing.
+      </p>
+    </header>
+
+    <section class="panel" aria-labelledby="inputHeading">
+      <div class="panel-header">
+        <h2 id="inputHeading">HTML Input</h2>
+        <div class="actions">
+          <button type="button" id="loadSampleBtn" class="btn secondary">Load Sample HTML</button>
+          <button type="button" id="clearBtn" class="btn ghost">Clear</button>
+          <button type="button" id="runAuditBtn" class="btn primary">Run Audit</button>
+        </div>
+      </div>
+
+      <label for="htmlInput" class="sr-only">Paste HTML markup to audit</label>
+      <textarea
+        id="htmlInput"
+        rows="11"
+        placeholder="Paste full HTML or a landing page section here..."
+      ></textarea>
+    </section>
+
+    <section class="summary-grid" aria-label="Audit metrics">
+      <article class="card">
+        <span class="label">Audit Score</span>
+        <strong id="scoreValue" class="value">0 / 100</strong>
+      </article>
+      <article class="card">
+        <span class="label">Issues Found</span>
+        <strong id="issueCount" class="value">0</strong>
+      </article>
+      <article class="card">
+        <span class="label">Word Count (Visible Text)</span>
+        <strong id="wordCount" class="value">0</strong>
+      </article>
+    </section>
+
+    <section class="panel" aria-labelledby="findingsHeading">
+      <div class="panel-header">
+        <h2 id="findingsHeading">Audit Findings &amp; Fixes</h2>
+        <span id="statusBadge" class="badge">Ready</span>
+      </div>
+      <ul id="findingsList" class="findings-list" aria-live="polite"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
